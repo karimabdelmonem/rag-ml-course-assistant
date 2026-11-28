@@ -1,0 +1,14 @@
+{
+  "embedding_model": "BAAI/bge-m3",
+  "llm_model": "qwen3:8b",
+  "collection_name": "ml_books",
+  "chunk_words": 600,
+  "chunk_overlap_words": 75,
+  "top_k": 4,
+  "books": [
+    "ISLP",
+    "Hands-On-ML"
+  ],
+  "num_chunks": 1260,
+  "created": "2026-11-27"
+}
